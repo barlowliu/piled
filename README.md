@@ -1,3 +1,5 @@
+
+
 本系统为树莓派控制98路LED指示灯的管理程序，全套硬件成本在300元内。
 使用简单的Get请求实现LED灯的常亮、闪烁等各种灵活控制。
 
@@ -99,10 +101,10 @@ PC8x7有PC817、PC827、PC837、PC847四种型号，对应1-4路控制，实现�
 root@raspberrypi:/home/pi# tree piled
 piled
 ├── conf
-│   └── app.conf
+│   └── app.conf
 ├── logs
-│   └── piled.log
-├── dos //文档目录
+│   └── piled.log
+├── docs //文档目录
 ├── piled
 ```
 
